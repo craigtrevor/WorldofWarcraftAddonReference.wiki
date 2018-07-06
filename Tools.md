@@ -1,5 +1,6 @@
 ## Useful Links
 * UI Beginners Guide: <https://wow.gamepedia.com/UI_beginner%27s_guide> (great tutorial teaching the meaning of Slash, Macros and Scripting languages)
+* WoW Addon Reference: <https://www.townlong-yak.com/>
 
 ## World of Warcraft Wiki
 * World of Warcraft API: <https://wow.gamepedia.com/World_of_Warcraft_API>
