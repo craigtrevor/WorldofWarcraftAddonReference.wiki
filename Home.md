@@ -1,5 +1,5 @@
 # World of Warcraft Addon Reference
 
-* Tools
+* [Tools](Tools)
 * WoW API
 
