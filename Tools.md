@@ -9,3 +9,4 @@
 * World of Warcraft API: <https://wow.gamepedia.com/World_of_Warcraft_API>
 * Global Function List: <https://wow.gamepedia.com/Global_functions>
 * Summary of API changes: <https://wow.gamepedia.com/API_change_summaries>
+* Lua: <https://wow.gamepedia.com/Lua>
